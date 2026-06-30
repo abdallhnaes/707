@@ -1,0 +1,18 @@
+طريقة بناء التطبيق من GitHub:
+
+1) اعمل مستودع جديد على GitHub.
+2) ارفع الملفات الموجودة داخل هذا المجلد.
+3) ادخل إلى Actions.
+4) اختر Build Daftari Pro APK.
+5) اضغط Run workflow.
+6) بعد انتهاء العملية، انزل للأسفل إلى Artifacts.
+7) حمّل DaftariPro-debug-apk.
+8) فك الضغط وخذ app-debug.apk وثبته على الهاتف.
+
+مهم:
+لا ترفع ملف ZIP كما هو داخل GitHub، بل فك الضغط وارفع الملفات والمجلدات نفسها:
+app
+.github
+build.gradle
+settings.gradle
+README.md
